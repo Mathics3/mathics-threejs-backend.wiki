@@ -1,0 +1,24 @@
+- [[Home|Home]]
+- primitives
+  - [[arrow|primitives ‐ arrow]]
+  - [[cone|primitives ‐ cone]]
+  - [[cuboid|primitives ‐ cuboid]]
+  - [[cylinder|primitives ‐ cylinder]]
+  - [[line|primitives ‐ line]]
+  - [[point|primitives ‐ point]]
+  - [[polygon|primitives ‐ polygon]]
+  - [[sphere|primitives ‐ sphere]]
+  - [[tube|primitives ‐ tube]]
+  - [[uniformPolyhedron|primitives ‐ uniformPolyhedron]]
+- lights
+  - [[ambient|lights ‐ ambient]]
+  - [[directional|lights ‐ directional]]
+  - [[spot|lights ‐ spot]]
+  - [[point|lights ‐ point]]
+- custom types
+  - [[color|types ‐ color]]
+  - [[coord|types ‐ coord]]
+  - [[element|types ‐ element]]
+- for developers
+  - [[edges|developers ‐ edges]]
+  - [[polygons|developers ‐ polygons]]
